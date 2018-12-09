@@ -1,4 +1,5 @@
 A map waypoint system consists of single waypoint nodes with connections to each other.
+The maximal amount of nodes a map waypoint system can have is **255**.
 
 ## Commands
 
@@ -43,3 +44,13 @@ A map waypoint system consists of single waypoint nodes with connections to each
 * pongbot_waypoint_load
 
 `Loads existing waypoint system`
+
+## Developers
+
+The waypoint system consists of a **WaypointManager**, **WaypointFileManager** and **WaypointNode**
+
+**WaypointManager** holds a list of all current **WaypointNode**s, registers all commands (except saving and loading) and contains helper functions.
+
+**WaypointFileManager** handles the saving and loading of waypoint systems and registers the commands associated with those.
+
+**WaypointNode** is a single node containing information about itself (like its position) and a list of all connected nodes.
