@@ -1,6 +1,8 @@
 A map waypoint system consists of single waypoint nodes with connections to each other.
 The maximal amount of nodes a map waypoint system can have is **255**.
 
+Waypoint files go to addons/pongbot/waypoints/
+
 ## Commands
 
 **NOTE: Most of these take the player who was the first to join the server as a reference.**
