@@ -1,6 +1,6 @@
 ## Developers
 
-**EdictsProvider** updates a list of all available edicts every second and provides them (duh).
+**EntityProvider** updates a list of all available entities every second and provides them (duh).
 
 **BotVisiblesProvider** filters those to only contain edicts which are relevant for bots.
 
